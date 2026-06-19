@@ -356,3 +356,13 @@ This removes all created AWS resources (Bedrock agents, Lambda functions, IAM ro
 - [Amazon Bedrock Agents Documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html)
 - [Multi-agent Collaboration](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-multi-agent.html)
 - [AWS CDK Bedrock Agents L1 Construct](https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_bedrock-readme.html)
+
+---
+
+## Further Reading
+
+| Document | Covers |
+|----------|--------|
+| [`docs/architecture.md`](docs/architecture.md) | Mermaid sequence diagrams, deployment dependency order, IAM policy breakdown |
+| [`docs/ecs-auth-patterns.md`](docs/ecs-auth-patterns.md) | Why ECS, bridge pattern (Lambda → ECS), m2m auth (IAM SigV4, JWT, mTLS, SQS async) |
+| [`lambdas/compute-bridge/`](lambdas/compute-bridge/) | Starter Lambda bridge with JWT token exchange for forwarding tasks to ECS |
